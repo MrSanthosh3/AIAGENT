@@ -1,0 +1,8 @@
+flask
+flask-cors
+groq
+python-dotenv
+requests
+numpy
+soundfile
+kokoro

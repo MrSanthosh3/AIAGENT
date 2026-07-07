@@ -1,0 +1,100 @@
+Server: http://localhost:5000
+Image engine: HuggingFace FLUX.1-schnell
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.11.236:5000
+Press CTRL+C to quit
+127.0.0.1 - - [14/Mar/2026 15:16:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:16:50] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:17:30] "POST /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:18:52] "POST /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:18:58] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:34] "OPTIONS /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:37] "POST /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:37] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:38] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:38] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:38] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:38] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:39] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:40] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:42] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:43] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:20:44] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:38] "OPTIONS /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:41] "POST /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:41] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:41] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:41] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:41] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:41] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:43] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:44] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:45] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:46] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:27:47] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:33:53] "OPTIONS /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:33:55] "POST /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:33:55] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:33:56] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:33:56] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:33:56] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:33:57] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:33:58] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:33:59] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:02] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:03] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:06] "OPTIONS /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:08] "POST /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:08] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:09] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:09] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:09] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:09] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:11] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:11] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:11] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:12] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:34:13] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:25] "OPTIONS /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:28] "POST /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:28] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:29] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:29] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:29] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:29] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:30] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:30] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:31] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:32] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:35] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:36] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:35:37] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:32] "OPTIONS /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:35] "POST /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:35] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:36] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:36] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:36] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:36] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:38] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:39] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:39] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:40] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:40] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:41] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:54] "OPTIONS /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:57] "POST /generate HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:57] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:57] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:57] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:57] "OPTIONS /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:36:59] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:37:00] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:37:01] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:37:01] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:37:02] "POST /image HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 15:37:02] "POST /image HTTP/1.1" 200 -
